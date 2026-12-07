@@ -1,181 +1,328 @@
-# ChorePal – Smart Chore Management Android App
+ChorePal – Smart Chore Management Android App
 
-## 📌 Project Overview
+📌 Project Overview
 
 ChorePal is an Android application designed to help families manage household chores and encourage children to build responsibility through a structured chore and reward system.
 
-Parents can create and assign chores to children, monitor their progress, review completed chores, and approve completed tasks. Children can view their assigned chores, mark them as completed, submit photo proof, and track their earned rewards.
+Parents can create and assign chores to children, monitor their progress, review completed chores, and approve or reject submitted tasks. Children can view their assigned chores, mark them as completed, submit photo proof, and track their earned rewards.
 
-The project is being developed as part of a Capstone course and focuses on applying software engineering practices to the development, testing, and deployment of a real-world mobile application.
+The application also includes AI-based features that provide household statistics, performance comparisons, and insights based on chore activity.
 
----
+🎯 Project Objectives
 
-## 🎯 Objectives
+Simplify household chore management for families.
 
-* Simplify household chore management
-* Help children build responsibility through assigned tasks
-* Provide a structured reward system
-* Provide separate experiences for parents and children
-* Build a simple and user-friendly Android application
-* Apply software development and testing practices throughout the project
+Encourage children to develop responsibility through assigned tasks.
 
----
+Provide a structured reward system to motivate children.
 
-## 🚀 Key Features
+Create separate interfaces for parents and children.
 
-### 👨‍👩‍👧 Parent Features
+Provide an easy-to-use and organized mobile application.
 
-* Create household chores
-* Assign chores to children
-* View assigned and created chores
-* Monitor children's chore progress
-* Review completed chores
-* Approve completed chores
-* Track children's rewards
-* Manage children within the household
+Apply software engineering practices throughout the development process.
 
-### 👦 Child Features
+🚀 Key Features
 
-* View assigned chores
-* View chore details
-* Mark chores as completed
-* Upload a photo as proof of completion
-* Submit completed chores for parent review
-* Track earned rewards
+👨‍👩‍👧 Parent Features
 
-### 🔐 Authentication & User Roles
+Create and assign chores to children.
 
-* User registration
-* User login
-* Parent and child accounts
-* Role-based access to application features
+View and manage assigned household chores.
 
-### 🏆 Reward System
+Monitor children's chore progress.
 
-* Chores can have rewards associated with them
-* Parents can approve completed chores
-* Approved chores contribute to the child's reward total
-* Children can view their earned rewards
+Review completed chores submitted by children.
 
-### 🤖 AI Features
+Approve or reject completed chores.
 
-ChorePal includes an AI-based Household Statistics and Insights feature that provides information about chore completion and generates insights based on household chore data.
+Track children's earned rewards.
 
-AI-based image verification for chore completion is planned as a future enhancement.
+Manage household members and children.
 
----
+👦 Child Features
 
-## 🏗️ System Architecture
+View assigned chores and their details.
 
-ChorePal is currently implemented as an Android application using Firebase for data storage and application functionality.
+Mark chores as completed.
 
-### Current Architecture
+Submit photo proof of completed chores.
 
-* **Frontend:** Android application built with Kotlin
-* **Development Environment:** Android Studio
-* **Database:** Firebase Firestore
-* **Authentication:** Application-based user authentication and role management
-* **Version Control:** Git and GitHub
+Submit completed tasks for parent review.
 
-The application uses Firebase Firestore to store and retrieve information related to users, households, chores, and rewards.
+Track chore approval status.
 
----
+View earned rewards and progress.
 
-## 📱 Platform
+🔐 Authentication and User Roles
 
-ChorePal is currently developed for **Android** using Kotlin and Android Studio.
+User registration and login.
 
-The application is tested using Android devices/emulators with an Internet connection for Firebase functionality.
+Separate parent and child accounts.
 
-Future versions may expand support to additional platforms.
+Role-based access to application features.
 
----
+Household-based user organization.
 
-## 🛠️ Technology Stack
+🏆 Reward System
 
-* **Kotlin** – Android application development
-* **Android Studio** – Development environment
-* **Firebase Firestore** – Database
-* **Git** – Version control
-* **GitHub** – Source code repository
-* **Android Emulator** – Application testing
+Parents can assign rewards to chores.
 
----
+Children earn rewards after completing assigned chores.
 
-## 👥 Team Cowboys
+Parents review and approve completed chores.
 
-* **Parth Chalise** – Team Lead, Documentation, Database
-* **Prashan Adhikari** – Backend, Frontend, UI/UX
-* **Sujit Sah** – Frontend, Documentation
-* **Sanghyeok Han** – Backend, Deployment
-* **Kevin Diaz** – Leadership, Frontend, Documentation
+Approved chores contribute to the child's reward total.
 
----
+Children can view their accumulated rewards.
 
-## 📅 Project Timeline
+🤖 AI Features
 
-### Capstone 1 – Spring
+ChorePal includes AI-based functionality to help families better understand household chore activity.
 
-* Requirements gathering
-* Project planning
-* System design
-* Software requirements
-* Initial application development
+Household Statistics and Insights: Provides insights based on household chore data.
 
-### Capstone 2 – Fall
+Performance Comparison: Helps compare chore completion and activity across household members.
 
-* Feature development
-* Application integration
-* Testing and acceptance testing
-* Defect identification and correction
-* Final documentation
-* Deployment preparation
+Child Insights: Provides insights into individual children's chore activity and progress.
 
----
+AI image verification was considered as a possible future enhancement.
 
-## 🔮 Future Enhancements
+🏗️ System Architecture
 
-* AI-based image verification for submitted chore photos
-* Improved push notifications
-* SMS/email notifications
-* Gamification features such as badges and levels
-* Additional household management features
-* Admin dashboard
-* Production deployment to the Google Play Store
-* Potential iOS version
+ChorePal is developed as a native Android application using Kotlin. Firebase services support the application's authentication and data-management functionality.
 
----
+The application uses:
 
-## 🧪 Testing
+Frontend: Android application developed with Kotlin.
 
-ChorePal is tested using acceptance test procedures to verify that the application's major completed features work as expected.
+Backend and Database: Firebase and Cloud Firestore.
 
-Testing covers important functionality including:
+Authentication: Firebase Authentication.
 
-* User registration
-* User login
-* Parent and child roles
-* Household management
-* Chore creation and assignment
-* Chore completion
-* Photo upload
-* Reward tracking
-* AI household statistics and insights
+Data Storage: Cloud Firestore for user, household, chore, and reward information.
 
-Testing is performed using the Android application, Android emulator, Android Studio, and Firebase Firestore.
+Version Control: Git and GitHub.
 
----
+📱 Platform
 
-## 📌 Repository Purpose
+Android mobile application.
 
-This repository contains the source code, documentation, testing materials, and development work for the ChorePal Capstone Project.
+Developed and tested using Android Studio.
 
-The repository is maintained by Team Cowboys as part of the team's Capstone II development and testing process.
+Tested using Android devices and emulators.
 
----
+Requires an internet connection for Firebase-dependent functionality.
 
-## ✅ Current Status
+🛠️ Technology Stack
 
-🚧 **Currently in Development – Capstone II**
+Technology
 
-ChorePal's core household, chore management, completion, photo upload, and reward functionality has been implemented and tested. Additional features and improvements are still being developed and refined before final deployment.
+Purpose
+
+Kotlin
+
+Application development
+
+Android Studio
+
+Development environment
+
+Firebase Authentication
+
+User authentication
+
+Cloud Firestore
+
+Database and data storage
+
+Git
+
+Version control
+
+GitHub
+
+Source code repository
+
+Android Emulator
+
+Application testing
+
+📥 Installation and Setup
+
+Prerequisites
+
+Before running the project, make sure you have:
+
+Android Studio Ladybug (2024.2.1) or newer.
+
+JDK 21.
+
+Android SDK and an Android emulator or physical Android device.
+
+Internet connection.
+
+Access to the project's Firebase configuration.
+
+1. Clone the Repository
+
+Open a terminal and run:
+
+git clone https://github.com/Monory1227/Capstone-Project-ChorePal.git
+
+2. Open the Project
+
+Open Android Studio.
+
+Select Open.
+
+Navigate to the cloned ChorePal project folder.
+
+Select the project and open it.
+
+3. Configure Firebase
+
+Make sure the project's Firebase configuration file is available in the appropriate application directory:
+
+app/google-services.json
+
+The project requires its Firebase configuration for Firebase-dependent functionality.
+
+4. Sync the Project
+
+Allow Android Studio to complete the Gradle sync.
+
+Wait for the required dependencies to download.
+
+Resolve any SDK or JDK configuration prompts if they appear.
+
+5. Run the Application
+
+Connect an Android device or start an emulator.
+
+Select the desired device in Android Studio.
+
+Click the Run button.
+
+Wait for the application to build and install.
+
+The ChorePal application should now launch on your selected Android device or emulator.
+
+🧪 Testing
+
+The application was tested throughout development to verify its functionality and identify defects.
+
+Testing included:
+
+User registration and login.
+
+Parent and child account functionality.
+
+Household management.
+
+Chore creation and assignment.
+
+Chore completion and photo submission.
+
+Parent review and approval or rejection of chores.
+
+Reward tracking.
+
+AI household statistics and insights.
+
+Performance comparisons and child insights.
+
+Testing was performed using Android devices, emulators, Android Studio, and Firebase services. User Acceptance Testing (UAT) and in-class peer evaluations were also conducted.
+
+👥 Team Cowboys
+
+Team Member
+
+Responsibilities
+
+Parth Chalise
+
+Team Lead, Documentation, Database, Frontend and AI Integration
+
+Prashan Adhikari
+
+Backend, Frontend, UI/UX, Quality Assurance
+
+Sujit Sah
+
+Frontend, Documentation
+
+Sanghyeok Han
+
+Backend, Deployment
+
+Kevin Diaz
+
+Leadership, Frontend, Documentation
+
+📅 Project Timeline
+
+Capstone I – Spring
+
+Requirements gathering.
+
+Project planning and task distribution.
+
+System design and documentation.
+
+Software requirements development.
+
+Initial application development.
+
+Capstone II – Fall
+
+Continued application development.
+
+Implementation of additional features.
+
+AI feature integration.
+
+Frontend and backend integration.
+
+Testing and defect identification.
+
+User Acceptance Testing.
+
+Documentation updates.
+
+Final project presentation and demonstration.
+
+🔮 Future Enhancements
+
+Although the core application functionality has been implemented, several enhancements could be considered for future development:
+
+AI-powered image verification for completed chores.
+
+Improved application notifications.
+
+SMS and email notifications.
+
+Additional badges, levels, and achievements.
+
+Expanded household management functionality.
+
+Administrative dashboard.
+
+Google Play Store deployment.
+
+Potential iOS application support.
+
+📂 Repository Purpose
+
+This repository contains the source code and supporting documentation for ChorePal, developed as part of the Capstone I and Capstone II projects.
+
+It serves as the central location for the application's development work, documentation, testing, and final source code submission.
+
+GitHub Repository:
+https://github.com/Monory1227/Capstone-Project-ChorePal
+
+✅ Project Status
+
+Completed – Capstone II
+
+The ChorePal application has completed its Capstone II development, testing, and final presentation. The core functionality has been implemented and tested, and the project source code and documentation are maintained in this repository.
